@@ -3,7 +3,7 @@
 An interactive Power BI dashboard built to analyze global e-commerce performance across sales, profit, shipping costs, product categories, and regions.
 
 ## Dashboard Preview
-![E-commerce Report Dashboard](dashboard.png)
+![E-commerce Report Dashboard](Dashboard - Global Store.pdf)
 
 ## Key Metrics
 * **Total Sales:** 12.64M
